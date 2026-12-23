@@ -1,0 +1,35 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*.log
+
+# Local source documents, generated evaluation sets, traces and credentials
+data/raw/
+data/eval_rag_local*.json
+data/results/
+*.pdf
+*.pem
+*.key
+*.p12
+*.sql
+*.sqlite*
+*.ipynb
+*.jsonl
+*.log
