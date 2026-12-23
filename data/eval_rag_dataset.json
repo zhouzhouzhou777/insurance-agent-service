@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "product_id": 9,
+    "expected_parent_id": "9dbbfc2c-5eab-43f9-8889-a774b28ef871",
+    "section_path": "新华人寿保险股份有限公司个人保险基本条款第三版 > 第四条 保险事故通知",
+    "question": "出险后多久得告诉保险公司？"
+  },
+  {
+    "id": 2,
+    "product_id": 2,
+    "expected_parent_id": "8cc0b217-2820-4176-a827-bff8c89826dd",
+    "section_path": "复星联合优选 K 重大疾病保险（互联网）条款 > 3 保险金申领 > 3.3 保险金申请",
+    "question": "申请重疾理赔时具体要交哪些材料？"
+  },
+  {
+    "id": 3,
+    "product_id": 1,
+    "expected_parent_id": "82b986b6-305a-4813-a19c-0d60fbcd1c6b",
+    "section_path": "1. 我们保什么 > 1.5 保险责任 > 1.5.1 必选责任 > 1.5.1.9 轻度疾病豁免保险费",
+    "question": "要是查出合同里说的那种轻度疾病，后面的保费是不是就不用交了？"
+  },
+  {
+    "id": 4,
+    "product_id": 12,
+    "expected_parent_id": "0c6a7f42-8b0b-45dc-b569-f32f6b1df478",
+    "section_path": "中国人民财产保险股份有限公司学生、幼儿意外伤害保险（互联网专属）条款 > 2 保障内容 > 2.1 保险责任 > 2.1.2 意外伤残保险责任",
+    "question": "孩子意外受伤后如果留下残疾，保险公司怎么赔？"
+  },
+  {
+    "id": 5,
+    "product_id": 4,
+    "expected_parent_id": "16ab4642-831d-4582-beb7-7beab4ed25b2",
+    "section_path": "复星联合优选二号长期住院医疗保险（费率可调）（互联网）条款 > 1 合同订立 > 1.1 合同构成",
+    "question": "我买的这份保险都包含哪些书面文件才算正式合同？"
+  },
+  {
+    "id": 6,
+    "product_id": 3,
+    "expected_parent_id": "7e2c4bef-6e66-4334-900e-093cd47b7915",
+    "section_path": "复星联合医联有盟重大疾病保险（互联网）条款 > 附表一 重大疾病 > 9 严重非恶性颅内肿瘤",
+    "question": "脑部良性肿瘤做开颅手术切除后重疾险能赔吗？"
+  },
+  {
+    "id": 7,
+    "product_id": 3,
+    "expected_parent_id": "52d150b0-2474-406e-85fa-16ce36a054f6",
+    "section_path": "复星联合医联有盟重大疾病保险（互联网）条款 > 8 其他事项 > 8.3 年龄性别错误",
+    "question": "买保险时如果我不小心把年龄或性别填错了会怎么处理？"
+  },
+  {
+    "id": 8,
+    "product_id": 2,
+    "expected_parent_id": "04db271d-bc5a-4edb-806d-ff7ddfcfb028",
+    "section_path": "复星联合优选 K 重大疾病保险（互联网）条款 > 8 其他事项 > 8.6 联系方式变更",
+    "question": "我搬家或者换手机号了，怎么通知你们更新联系方式？"
+  },
+  {
+    "id": 9,
+    "product_id": 12,
+    "expected_parent_id": "9fb666bb-272d-408d-8c55-9ed5ecfaf522",
+    "section_path": "中国人民财产保险股份有限公司学生、幼儿意外伤害保险（互联网专属）条款 > 2 保障内容 > 2.1 保险责任",
+    "question": "孩子在学校期间意外受伤导致伤残，保险公司会赔吗？"
+  },
+  {
+    "id": 10,
+    "product_id": 2,
+    "expected_parent_id": "96aa4cbc-c8ab-439f-a9ba-fcc7bb292d2c",
+    "section_path": "复星联合优选 K 重大疾病保险（互联网）条款 > 2 提供的保障 > 2.4 责任免除 > 2.4.1 身故或全残保险金责任免除",
+    "question": "如果因为酒驾出事故导致身故，保险公司是不是就不赔身故保险金了？"
+  },
+  {
+    "id": 11,
+    "product_id": 10,
+    "expected_parent_id": "5f0c044b-fd34-4480-a13c-b5d33a076f5a",
+    "section_path": "中国太平洋财产保险股份有限公司个人人身意外伤害保险（互联网）条款 > 第三部分 保险期间、保险金额和保险费 > 第十二条 保险金额和保险费",
+    "question": "保费没交齐的话，保险公司还会赔吗？"
+  },
+  {
+    "id": 12,
+    "product_id": 8,
+    "expected_parent_id": "800cdd38-b0b6-47fd-9090-2b461064946e",
+    "section_path": "太保福有余（2025）终身寿险（分红型）条款 > 3. 保单红利 > 3.1 保单红利的确定",
+    "question": "每年能分到多少红利是固定的吗？"
+  },
+  {
+    "id": 13,
+    "product_id": 2,
+    "expected_parent_id": "654c0173-11f1-42fa-9d0a-dc84445e41c5",
+    "section_path": "复星联合优选 K 重大疾病保险（互联网）条款 > 1 合同订立 > 1.1 合同构成",
+    "question": "我跟保险公司签的这个重疾险合同，到底由哪些文件组成？"
+  },
+  {
+    "id": 14,
+    "product_id": 8,
+    "expected_parent_id": "9a31e571-90a3-4dea-a2fc-c257c7e7be43",
+    "section_path": "太保福有余（2025）终身寿险（分红型）条款 > 12. 释义 > 12.8 意外伤害",
+    "question": "猝死算不算意外伤害导致的身故，能不能赔？"
+  },
+  {
+    "id": 15,
+    "product_id": 6,
+    "expected_parent_id": "3567fb62-1284-44e7-8c03-2462d78c2622",
+    "section_path": "众安在线财产保险股份有限公司个人医疗保险条款（互联网 2025版） > 第二部分 保障内容 > 第六条 保险责任 > （三）特定疾病康复住院费用医疗保险金（必选）",
+    "question": "确诊特定疾病后180天内的康复住院费都能报吗？"
+  },
+  {
+    "id": 16,
+    "product_id": 1,
+    "expected_parent_id": "cb9000a1-330b-4b49-a2ce-c6b5c8ca1710",
+    "section_path": "1. 我们保什么 > 1.5 保险责任 > 1.5.1 必选责任 > 1.5.1.13 严重肥胖手术关爱保险金",
+    "question": "如果孩子在18岁前因严重肥胖做了减重手术，保险公司能赔多少钱？"
+  },
+  {
+    "id": 17,
+    "product_id": 1,
+    "expected_parent_id": "3f171e17-9a0c-41c5-86e2-10588e0acb07",
+    "section_path": "1. 我们保什么 > 1.5 保险责任 > 1.5.1 必选责任 > 1.5.1.12 卵圆孔未闭关爱保险金",
+    "question": "如果我60岁前因为卵圆孔未闭得了重疾，能多赔多少钱？"
+  },
+  {
+    "id": 18,
+    "product_id": 2,
+    "expected_parent_id": "a0f28f4c-4b7b-4df7-84b1-bb9f84ff3f13",
+    "section_path": "复星联合优选 K 重大疾病保险（互联网）条款 > 2 提供的保障 > 2.3 保险责任",
+    "question": "买保到70岁的话，哪些保障是必须选的、哪些可以自己挑？"
+  },
+  {
+    "id": 19,
+    "product_id": 3,
+    "expected_parent_id": "f84cb65a-ab79-4756-8883-5baccffc697b",
+    "section_path": "复星联合医联有盟重大疾病保险（互联网）条款 > 7 合同解除 > 7.1 解除合同的手续及风险",
+    "question": "买完这份重疾险后如果反悔不想保了，需要交哪些材料、多久能退钱、会不会有损失？"
+  },
+  {
+    "id": 20,
+    "product_id": 3,
+    "expected_parent_id": "20fb2f8a-fc8e-4666-acfc-41c09146bc51",
+    "section_path": "复星联合医联有盟重大疾病保险（互联网）条款 > 附表一 重大疾病 > 2 较重急性心肌梗死",
+    "question": "什么程度的心梗才能按较重急性心肌梗死赔？"
+  },
+  {
+    "id": 21,
+    "product_id": 7,
+    "expected_parent_id": "a2c023a1-ebd4-48a6-bfd8-c7f7ef1c902a",
+    "section_path": "第12章 转换年金权益",
+    "question": "这份保险要保满几年、人到了多大岁数才能申请把现金价值转成买年金？"
+  },
+  {
+    "id": 22,
+    "product_id": 9,
+    "expected_parent_id": "21922ff0-828e-400c-a4db-ed119b214fd3",
+    "section_path": "E增福优享版终身寿险（互联网）利益条款 > 第二条 投保范围",
+    "question": "这款寿险接受多大年龄的人投保？"
+  },
+  {
+    "id": 23,
+    "product_id": 1,
+    "expected_parent_id": "23459ee8-758c-43f8-9b4f-c329b0b8a46d",
+    "section_path": "1. 我们保什么 > 1.5 保险责任 > 1.5.1 必选责任 > 1.5.1.10 首次特定疾病保险金",
+    "question": "如果第一次得的重病不是特定疾病，那这个特定疾病保险金还能赔吗？"
+  },
+  {
+    "id": 24,
+    "product_id": 8,
+    "expected_parent_id": "080ede57-f07b-452b-9fa8-ea848cb2d045",
+    "section_path": "太保福有余（2025）终身寿险（分红型）条款 > 5. 保险费的支付 > 5.1 保险费的支付",
+    "question": "这个保险的保费能分几年交？"
+  },
+  {
+    "id": 25,
+    "product_id": 3,
+    "expected_parent_id": "9e74614a-80f0-4637-a3fa-a5a3f0455db8",
+    "section_path": "复星联合医联有盟重大疾病保险（互联网）条款 > 3 保险金申领 > 3.3 保险金申请 > 3.3.2 一般医疗保险金申请",
+    "question": "申请报销一般医疗费用需要准备哪些材料？"
+  },
+  {
+    "id": 26,
+    "product_id": 11,
+    "expected_parent_id": "46e34ff6-1bab-4930-a686-16c4edd0e115",
+    "section_path": "中国太平洋财产保险股份有限公司个人人身意外伤害保险（互联网）条款 > 第四部分 保险金的申请和给付 > 第十三条 保险事故通知",
+    "question": "出事后得多久内告诉保险公司，拖着不报会不会影响理赔？"
+  },
+  {
+    "id": 27,
+    "product_id": 9,
+    "expected_parent_id": "6289c49f-e00c-49bb-af1d-224b33a4ee00",
+    "section_path": "新华人寿保险股份有限公司个人保险基本条款第三版 > 第九条 本公司合同解除权的限制",
+    "question": "保险公司知道我隐瞒情况后多久内可以解除合同？"
+  },
+  {
+    "id": 28,
+    "product_id": 11,
+    "expected_parent_id": "25aa21ff-b0d4-470c-9042-e82e65e1983e",
+    "section_path": "中国太平洋财产保险股份有限公司个人人身意外伤害保险（互联网）条款 > 第一部分 基本条款 > 第八条 争议处理",
+    "question": "如果对理赔有争议，是去仲裁还是去法院解决？"
+  },
+  {
+    "id": 29,
+    "product_id": 6,
+    "expected_parent_id": "60d45e79-509d-4777-b837-a0c883742091",
+    "section_path": "众安在线财产保险股份有限公司个人医疗保险条款（互联网 2025版） > 第二部分 保障内容 > 第六条 保险责任 > （一）一般医疗及外购药械费用医疗保险金（必选）",
+    "question": "住院前后30天的门诊费用也能报吗？"
+  },
+  {
+    "id": 30,
+    "product_id": 3,
+    "expected_parent_id": "ca8f6d8c-a1df-42ca-ba2b-0634457250d6",
+    "section_path": "复星联合医联有盟重大疾病保险（互联网）条款 > 8 其他事项 > 8.1 明确说明与如实告知",
+    "question": "买这份保险时，如果我没如实告知健康状况会有什么后果？"
+  },
+  {
+    "id": 31,
+    "product_id": 6,
+    "expected_parent_id": "7292c3db-b300-49bf-ba5c-0620a02c1234",
+    "section_path": "众安在线财产保险股份有限公司个人医疗保险条款（互联网 2025版） > 第三部分 保险人的义务 > 第十三条 保险金的给付",
+    "question": "申请理赔后多久能拿到钱？"
+  },
+  {
+    "id": 32,
+    "product_id": 8,
+    "expected_parent_id": "2057b3eb-afae-498d-8e9d-1fadef777586",
+    "section_path": "太保福有余（2025）终身寿险（分红型）条款 > 12. 释义 > 12.7 全残",
+    "question": "眼睛瞎了或者手脚截肢了，算不算全残能赔？"
+  },
+  {
+    "id": 33,
+    "product_id": 4,
+    "expected_parent_id": "896787a2-c103-48f7-8e74-4a4085abf9cd",
+    "section_path": "复星联合优选二号长期住院医疗保险（费率可调）（互联网）条款 > 1 合同订立 > 1.4 犹豫期",
+    "question": "买完这个保险后多少天内反悔能全额退保费？"
+  },
+  {
+    "id": 34,
+    "product_id": 1,
+    "expected_parent_id": "ab4ecbdc-cd71-4a26-959a-dab07b052978",
+    "section_path": "信美相互互联网星辰守护B款少儿重大疾病保险条款",
+    "question": "这份保险的投保人和被保险人分别是谁？"
+  },
+  {
+    "id": 35,
+    "product_id": 12,
+    "expected_parent_id": "2e62ff91-2a54-477d-8987-eb9302f54c84",
+    "section_path": "中国人民财产保险股份有限公司学生、幼儿意外伤害保险（互联网专属）条款 > 5 保险金申请 > 5.2 意外伤残保险金申请",
+    "question": "孩子意外伤残后申请理赔需要准备哪些材料？"
+  },
+  {
+    "id": 36,
+    "product_id": 3,
+    "expected_parent_id": "f9b29703-e3c3-4bd1-85f4-89d463ae3e9f",
+    "section_path": "复星联合医联有盟重大疾病保险（互联网）条款",
+    "question": "条款里那些专业名词的解释是不是整份合同都算数？"
+  },
+  {
+    "id": 37,
+    "product_id": 11,
+    "expected_parent_id": "eb41add5-c72f-4556-b6eb-bdd777a14bf1",
+    "section_path": "中国太平洋财产保险股份有限公司个人人身意外伤害保险（互联网）条款 > 第一部分 基本条款 > 第七条 合同解除与终止",
+    "question": "我要是中途不想保了，需要准备哪些材料去办退保？"
+  },
+  {
+    "id": 38,
+    "product_id": 4,
+    "expected_parent_id": "1a61a904-41b0-40d3-9911-6200bf326b8a",
+    "section_path": "复星联合优选二号长期住院医疗保险（费率可调）（互联网）条款 > 4 保险费交纳 > 4.2 新续保合同交费期",
+    "question": "续保后最晚多久交保费，这期间出事还能赔吗？"
+  },
+  {
+    "id": 39,
+    "product_id": 2,
+    "expected_parent_id": "a744437d-241f-4115-a379-4e98a62c6c73",
+    "section_path": "复星联合优选 K 重大疾病保险（互联网）条款 > 附表一 重大疾病 > 9. 严重非恶性颅内肿瘤",
+    "question": "脑垂体瘤、脑囊肿和脑血管瘤这类脑部肿瘤是不是都不赔？"
+  },
+  {
+    "id": 40,
+    "product_id": 3,
+    "expected_parent_id": "c8d8a37e-188e-48f8-aba6-a23d6b1fbd14",
+    "section_path": "复星联合医联有盟重大疾病保险（互联网）条款 > 6 合同效力中止和恢复 > 6.2 合同效力恢复",
+    "question": "保单失效两年内还能申请恢复吗，需要补交哪些钱？"
+  }
+]
